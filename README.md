@@ -17,7 +17,7 @@ The translations of words, phrases and expressions are human-reviewed but applie
 
 # Upcoming changes and additions
 - A new font exclusively for the Perso-Arabic Script
-- A Romanized version with my merit's proposed latin alphabet for persian
+- A Romanized version with merit's proposed latin alphabet for persian
 
 
 
