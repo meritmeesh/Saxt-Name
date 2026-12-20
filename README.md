@@ -1,2 +1,37 @@
-# Saxt-Name
-A purist Persian (Parsi) translation resource pack for Minecraft
+# Sâxt-Nâmé
+Sâxt-Nâmé (Persian: ساخت‌نامه [sɒːxt̪ʰnɒː.mé]) is A purist Persian (Parsi) translation resource pack for Minecraft
+
+<i>This is kind of a joke translation and not supposed to be taken too seriously. Just a fun little project.</i>
+
+It's still under development so you might find errors, mistranslations and left-over loanwords. I would highly appreciate collaborations and submission of proposals.
+
+The translations of words, phrases and expressions are human-reviewed but applied by AI [^1] since the sheer amount of texts is too great for a singular human to write so there may be manual work to be done.
+
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[^1]: <i>Just so you know, I do not embrace or support AI, This is just my temparory solution to this. I am hoping by making this project public, passionate and knowledgable people will come together and help to get it done.</i>
+
+
