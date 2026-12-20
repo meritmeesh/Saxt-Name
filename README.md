@@ -7,6 +7,14 @@ It's still under development so you might find grammatical and translation error
 
 The translations of words, phrases and expressions are human-reviewed but applied by AI [^1] since the sheer amount of texts is too great for a singular human to write so there may be manual work to be done.
 
+# How to install and use
+## Manual
+1. Download the zip file
+2. Place the file in your version's resource pack folder
+*You can open the folder by running Minecraft -> "Options" -> "Resource Packs" -> "Open resource pack folder" or on Windows `AppData/Roaming/.minecraft/downloads` and on Linux `~/.minecraft/resourcepacks/`*
+3. Now go into the Resource Pack page in the Options and Select and Activate the Pack
+4. You can now go into the languages menu then find and select "پارسی (ایرانشهر)" and click "Apply".
+
 # Upcoming changes and additions
 - A new font exclusively for the Perso-Arabic Script
 - A Romanized version with my merit's proposed latin alphabet for persian
