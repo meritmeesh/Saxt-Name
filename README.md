@@ -7,7 +7,9 @@ It's still under development so you might find grammatical and translation error
 
 The translations of words, phrases and expressions are human-reviewed but applied by AI [^1] since the sheer amount of texts is too great for a singular human to write so there may be manual work to be done.
 
-
+# Upcoming changes and additions
+- A new font exclusively for the Perso-Arabic Script
+- A Romanized version with my merit's proposed latin alphabet for persian
 
 
 
