@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "description": "Purist Persian (Parsi) Translation Pack",
+    "min_format": [97, 1],
+    "max_format": [97, 1]
+  },
+  "language": {
+    "pe_ir": {
+      "name": "پارسی",
+      "region": "ایرانشهر",
+      "bidirectional": true
+    }
+  }
+}
