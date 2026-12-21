@@ -7,6 +7,9 @@ It's still under development so you might find grammatical and translation error
 
 The translations of words, phrases and expressions are human-reviewed but applied by AI [^1] since the sheer amount of texts is too great for a singular human to write so there may be manual work to be done.
 
+# Dependencies
+- <a href="https://github.com/meritmeesh/MC-Persian-Fix">Persian Fix</a> mod by me (Optional but highly recommended)
+
 # How to install and use
 ## Manual
 1. Download the zip file
@@ -14,13 +17,6 @@ The translations of words, phrases and expressions are human-reviewed but applie
 *You can open the folder by running Minecraft -> "Options" -> "Resource Packs" -> "Open resource pack folder" or on Windows `AppData/Roaming/.minecraft/downloads` and on Linux `~/.minecraft/resourcepacks/`*
 3. Now go into the Resource Pack page in the Options and Select and Activate the Pack
 4. You can now go into the languages menu then find and select "پارسی (ایرانشهر)" and click "Apply".
-
-# A major issue...
-As of now, Persian text has a problem being rendered due to the additional characters it has.
-> for example: "یک نفره" is shown as "ی‌ک نفره"
-
-I would recommend using a certain mod from curseforge, made specially for Persian text but it's completely vibe-coded so I don't condone it.
-So if anyone with experience can fix the issue, their help is greatly appreciated.
 
 # Upcoming changes and additions
 - A new font exclusively for the Perso-Arabic Script
