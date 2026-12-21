@@ -1,5 +1,5 @@
 # Sâxt-Nâme
-**Sâxt-Nâme** (Persian: **ساخت‌نامه** [sɒːxt̪ʰnɒː.mé]) is A purist Persian (Parsi) translation resource pack for Minecraft
+**Sâxt-Nâme** (Perso-Arabic: **ساخت‌نامه** [sɒːxt̪ʰnɒː.mé]) is A purist Persian (Parsi) translation resource pack for Minecraft
 
 <i>This is kind of a joke translation and not supposed to be taken too seriously. Just a fun little project.</i>
 
