@@ -12,7 +12,7 @@ The translations of words, phrases and expressions are human-reviewed but applie
 
 # How to install and use
 ## Manual
-1. Download the zip file
+1. Download the zip file from the <a href="https://github.com/meritmeesh/Saxt-Name/releases">releases</a>
 2. Place the file in your version's resource pack folder
 *You can open the folder by running Minecraft -> "Options" -> "Resource Packs" -> "Open resource pack folder" or on Windows `AppData/Roaming/.minecraft/downloads` and on Linux `~/.minecraft/resourcepacks/`*
 3. Now go into the Resource Pack page in the Options and Select and Activate the Pack
